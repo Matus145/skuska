@@ -1,0 +1,19 @@
+#cislo =float (input("Zadaj cenu jedneho vyrobku:"))
+#spolu = cislo *4
+#print("4 vyrobky stoji",spolu,"eur")
+
+#cislo=14
+#print(round(82.264,))
+
+#cislo =input("zadaj desatinne cislo:",cislo)
+#round (cislo)
+#cislo=
+
+#meno,x,y= "A",180,225
+#r="bod {} na suradniciach({},{})".format(meno,x,y)
+#print(f"bod {meno} na suradniciach ({x},{y})")
+#print(r)
+
+cislo_str=round (input("zadaj cenu jedneho vyrobku:"))
+spolu = cislo*5
+print("5 vyrobkov stoji",spolu,"eur")
